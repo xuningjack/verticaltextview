@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">竖排文本</string>
+    <string name="compat_range">Android 8.0（API 26）至 Android 17（API 37）</string>
+    <string name="page_bottom_to_top">从下往上</string>
+    <string name="page_top_to_bottom">从上往下</string>
+    <string name="page_poem">诗词分列</string>
+    <string name="page_playground">自定义</string>
+    <string name="caption_bottom_to_top">整段文字逆时针转 90°，行首在下方，颜色从绿过渡到红。</string>
+    <string name="caption_top_to_bottom">整段文字顺时针转 90°，行首在上方。</string>
+    <string name="caption_poem">每个字单独成行，各列从右向左。这是中文竖排的阅读顺序。</string>
+    <string name="caption_playground">改文字、方向和渐变，下面即时显示。</string>
+    <string name="sample_label">竖向文本</string>
+    <string name="custom_text_label">文本</string>
+    <string name="direction_label">方向</string>
+    <string name="gradient_label">绿到红渐变</string>
+    <string name="empty_preview">输入文字后在这里预览</string>
+</resources>
